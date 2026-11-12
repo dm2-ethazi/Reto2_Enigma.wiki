@@ -30,55 +30,55 @@ No sustituye a las ceremonias de Scrum ni es un requisito de Scrum: es la forma 
 
 ### PP-01 · Sprint 1
 
-- **Fecha:** `PENDIENTE`
-- **Duración:** 45 min (`PENDIENTE` confirmar)
-- **Issue:** `PENDIENTE`
-- **Participantes:** `PENDIENTE`
+- **Fecha:** `30/10`
+- **Duración:** 45 min
+- **Issue:** `selector archivos javafx/android/python`
+- **Participantes:** `Carlos y Kenneth`
 - **Rotación de roles:**
-  - Minutos 0–22: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-  - Minutos 22–45: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-- **Decisión técnica:** `PENDIENTE`
-- **Resultado:** `PENDIENTE`
-- **Evidencias:** `PENDIENTE` (enlace a Issue/PR/commit)
+  - Minutos 0–22: `Carlos` (driver) · `Kenneth` (navigator)
+  - Minutos 22–45: `Kenneth` (driver) · `Carlos` (navigator)
+- **Decisión técnica:** `Varios selectores de archivos en javafx y el de destino sea la carpeta de destino`
+- **Resultado:** `Satisfactorio`
+- **Evidencias:** `selector archivos javafx/android/python`
 
 ### PP-02 · Sprint 1
 
-- **Fecha:** `PENDIENTE`
-- **Duración:** 45 min (`PENDIENTE` confirmar)
-- **Issue:** `PENDIENTE`
-- **Participantes:** `PENDIENTE`
+- **Fecha:** `5/11`
+- **Duración:** 45 min
+- **Issue:** `Descifrado cesar Android`
+- **Participantes:** `Kenneth y Koldo`
 - **Rotación de roles:**
-  - Minutos 0–22: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-  - Minutos 22–45: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-- **Decisión técnica:** `PENDIENTE`
-- **Resultado:** `PENDIENTE`
-- **Evidencias:** `PENDIENTE`
+  - Minutos 0–22: `Kenneth` (driver) · `Koldo` (navigator)
+  - Minutos 22–45: `Koldo` (driver) · `Kenneth` (navigator)
+- **Decisión técnica:** `Utilizar los caracteres ASCII imprimibles`
+- **Resultado:** `Satisfactorio`
+- **Evidencias:** `Descifrado cesar Android`
 
 ### PP-03 · Sprint 2
 
-- **Fecha:** `PENDIENTE`
-- **Duración:** 45 min (`PENDIENTE` confirmar)
-- **Issue:** `PENDIENTE`
-- **Participantes:** `PENDIENTE`
+- **Fecha:** `9/11`
+- **Duración:** 45 min 
+- **Issue:** `Estados de juego Unity`
+- **Participantes:** `Kenneth y Koldo`
 - **Rotación de roles:**
-  - Minutos 0–22: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-  - Minutos 22–45: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-- **Decisión técnica:** `PENDIENTE`
-- **Resultado:** `PENDIENTE`
-- **Evidencias:** `PENDIENTE`
+  - Minutos 0–22: `Koldo` (driver) · `Kenneth` (navigator)
+  - Minutos 22–45: `Kenneth` (driver) · `Koldo` (navigator)
+- **Decisión técnica:** `El fantasma no avanzara continuamente, tendra puntos especificos a los que ira y se dentendra`
+- **Resultado:** `Satisfactorio`
+- **Evidencias:** `Estados de juego Unity`
 
 ### PP-04 · Sprint 2
 
-- **Fecha:** `PENDIENTE`
-- **Duración:** 45 min (`PENDIENTE` confirmar)
-- **Issue:** `PENDIENTE`
-- **Participantes:** `PENDIENTE`
+- **Fecha:** `11/11`
+- **Duración:** 45 min 
+- **Issue:** `Pruebas cifrado / descrifrado`
+- **Participantes:** `Carlos y Koldo`
 - **Rotación de roles:**
-  - Minutos 0–22: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-  - Minutos 22–45: `PENDIENTE` (driver) · `PENDIENTE` (navigator)
-- **Decisión técnica:** `PENDIENTE`
-- **Resultado:** `PENDIENTE`
-- **Evidencias:** `PENDIENTE`
+  - Minutos 0–22: `Carlos ` (driver) · `Koldo` (navigator)
+  - Minutos 22–45: `Koldo` (driver) · `Carlos ` (navigator)
+- **Decisión técnica:** `Se ha implementado bien todos los descifrados`
+- **Resultado:** `Satisfactorio`
+- **Evidencias:** `Pruebas cifrado / descrifrado`
 
 ## Parejas previstas en el contrato
 
