@@ -2,6 +2,8 @@
 
 Documentación de seguimiento del **Reto 2 de metodologías ágiles** para el monorrepo `dm2-ethazi/Reto2_Enigma`: cuatro clientes (Python, JavaFX, Android, Unity) sobre el mismo contrato técnico **R2AE**.
 
+> **Nota sobre la documentación técnica:** Los manuales de instalación, guías de uso, dependencias y especificaciones técnicas de cada aplicación, así como la documentación general del proyecto, se encuentran detallados en el `README.md` raíz y en los `README.md` específicos de cada subdirectorio del repositorio.
+
 ## Índice
 
 | Página | Contenido |
@@ -17,22 +19,19 @@ Documentación de seguimiento del **Reto 2 de metodologías ágiles** para el mo
 - **Tablero:** https://github.com/orgs/dm2-ethazi/projects/16
 - **Contrato técnico:** `Contrato_Tecnico_Reto_02_Enigma_v1.1.pdf` (raíz del repositorio)
 - **Guía de metodologías:** `Guía de metodologías ágiles y seguimiento de proyectos (Intro Reto 2).pdf`
+- **Manuales de instalación, uso y documentación técnica:** Disponibles en el `README.md` principal y en los respectivos `README.md` dentro de cada módulo (`android/`, `javafx/`, `python-cli/`, `unity/` y `docs/`).
 
 ## Estructura del monorrepo
 
-```
-android/      Cliente Android (Kotlin): AES de imágenes y César de textos
-javafx/       Cliente de escritorio JavaFX
-python-cli/   Cliente de consola Python (referencia de formato R2AE)
-unity/        Escena Unity
-docs/         Documentación técnica y de metodología
+```text
+android/      Cliente Android (Kotlin): AES de imágenes y César de textos (incluye README de instalación y uso)
+javafx/       Cliente de escritorio JavaFX (incluye README de instalación y uso)
+python-cli/   Cliente de consola Python (referencia de formato R2AE e incluye README de instalación y uso)
+unity/        Escena Unity (incluye README de instalación y uso)
+docs/         Documentación técnica, decisiones de arquitectura, evidencias y metodología (incluye índice en README)
 .github/      Workflows de CI y de revisión
+README.md     Visión general del proyecto e índice hacia la documentación y manuales de cada aplicación
 ```
-
-## Cómo se publica esta wiki
-
-Estas páginas se mantienen versionadas en el repositorio (`docs/wiki/*.md`) y se copian a la pestaña **Wiki** del repositorio, empezando por `Home`. Así la documentación queda también en el historial de commits, como pide la guía.
-
 ## Equipo
 
 | Integrante | Responsabilidad principal |
@@ -40,3 +39,4 @@ Estas páginas se mantienen versionadas en el repositorio (`docs/wiki/*.md`) y s
 | Carlos | JavaFX, experiencia de usuario, pruebas y accesibilidad |
 | Koldo | Python, interoperabilidad R2AE, diseño y documentación |
 | Kenneth | Android, Unity, validación técnica y CI/CD |
+
