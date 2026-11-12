@@ -91,9 +91,9 @@ El tablero solo trae estimaciones. La cifra real cerrada hasta ahora es la de Ko
 | Integrante | Estimado (tablero) | Real declarado | Desviación | Desviación % |
 |---|---|---|---|---|
 | **Koldo** | 82 h (18 Issues, compartidas incluidas) | **50 h** | −32 h | −39,0 % |
-| Carlos | 47 h (9 Issues) | `48` | — | — |
-| Kenneth | 47 h (11 Issues, compartidas incluidas) | `49` | — | — |
-| Sin asignar (#4, #21) | 9 h | `PENDIENTE` | — | — |
+| Carlos | 47 h (9 Issues) | **48h** | — | — |
+| Kenneth | 47 h (11 Issues, compartidas incluidas) | **49h** | — | — |
+| Sin asignar (#4, #21) | 9 h | **147h** | — | — |
 | **Total** | **170 h** | **50 h declaradas** | — | — |
 
 Lectura del dato:
